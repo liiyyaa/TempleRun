@@ -23,6 +23,16 @@ scene.add(ground);
 camera.position.z = 5;
 camera.position.y = 2;
 
+// Handle keyboard input
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'a') {
+        player.position.x -= 0.1;
+    }
+    if (event.key === 'd') {
+        player.position.x += 0.1;
+    }
+});
+
 // Animation loop
 function animate() {
     requestAnimationFrame(animate);
